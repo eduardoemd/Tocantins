@@ -1,0 +1,16 @@
+{
+  "name": "Tocantins",
+  "symbol": "TOC",
+  "description": "Tocantins (TOC) — criptomoeda criada para a comunidade de Gurupi, Tocantins. Logo: girassol / sol 🌻",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Sunflower_sky_backdrop.jpg",
+  "attributes": [
+    {
+      "trait_type": "Logo",
+      "value": "Girassol 🌻"
+    },
+    {
+      "trait_type": "Rede",
+      "value": "Solana Devnet"
+    }
+  ]
+}
